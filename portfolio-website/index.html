@@ -1,79 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Piyush Bisht - Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piyush Bisht | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- Navigation -->
+  <header>
     <nav>
-        <div class="logo">Piyush Bisht</div>
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+      <h1 class="logo">Piyush <span>Bisht</span></h1>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </nav>
+  </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <h1>Hello, I'm <span class="highlight">Piyush Bisht</span></h1>
-        <p>Web Developer | Programmer | Designer</p>
-        <a href="#projects" class="btn">View My Work</a>
-    </section>
+  <section id="about" class="fade-in">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>Hi, I'm <strong>Piyush Bisht</strong>, and this marks the beginning of my journey into the world of software development. This first project may be simple, but it carries the essence of my curiosity, persistence, and passion for learning. From structuring code to exploring GitHub, every step in building this was a stepping stone toward becoming a better developer. Every expert was once a beginner — and this is where my story begins.</p>
+    </div>
+  </section>
 
-    <!-- About Section -->
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            I am a passionate web developer who enjoys creating visually appealing and functional websites. I focus on building responsive, user-friendly designs that blend aesthetics with modern technology.
-        </p>
-    </section>
+  <section id="projects" class="fade-in">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <a href="YOUR_PROJECT_LINK_1" target="_blank" class="project-card">
+          <h3>Expense Tracker</h3>
+          <p>Track your expenses and manage your budget efficiently.</p>
+        </a>
+        <a href="YOUR_PROJECT_LINK_2" target="_blank" class="project-card">
+          <h3>Bill Splitter</h3>
+          <p>Split expenses with friends effortlessly.</p>
+        </a>
+        <a href="YOUR_PROJECT_LINK_3" target="_blank" class="project-card">
+          <h3>Portfolio Site</h3>
+          <p>A personal website showcasing my work and skills.</p>
+        </a>
+      </div>
+    </div>
+  </section>
 
-    <!-- Projects Section -->
-    <section id="projects">
-        <h2 class="big-heading">Projects</h2>
-        <div class="project-card">
-            <h3>Personal Portfolio Website</h3>
-            <p>
-                A sleek and modern personal portfolio website built with HTML, CSS, and JavaScript. 
-                Showcases my projects, skills, and contact details in a clean, responsive layout suitable for all devices.
-            </p>
-            <a href="#" class="btn small-btn">GitHub</a>
-        </div>
-    </section>
+  <section id="contact" class="fade-in">
+    <div class="container">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:peeyushbisht7@gmail.com">peeyushbisht7@gmail.com</a></p>
+      <p>GitHub: <a href="https://github.com/yuxhhh" target="_blank">github.com/yuxhhh</a></p>
+    </div>
+  </section>
 
-    <!-- Skills Section -->
-    <section id="skills">
-        <h2>Skills</h2>
-        <div class="skills-container">
-            <div class="skill">
-                <h3>HTML</h3>
-                <p>Proficient in creating structured and semantic HTML pages that form the backbone of functional and accessible websites, ensuring compatibility across browsers and devices.</p>
-            </div>
-            <div class="skill">
-                <h3>CSS</h3>
-                <p>Skilled in styling and designing responsive layouts using CSS, including modern techniques like Flexbox and Grid, to ensure a visually consistent and attractive user experience.</p>
-            </div>
-            <div class="skill">
-                <h3>JavaScript</h3>
-                <p>Experienced in adding interactivity and functionality to websites using JavaScript, handling DOM manipulation, events, and API integrations for dynamic user interfaces.</p>
-            </div>
-        </div>
-    </section>
+  <footer>
+    <p>&copy; 2025 Piyush Bisht. All Rights Reserved.</p>
+  </footer>
 
-    <!-- Contact Section -->
-    <section class="contact">
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:peeyushbisht7@gmail.com">peeyushbisht7@gmail.com</a></p>
-    <p>GitHub: <a href="https://github.com/yuxhhh" target="_blank">github.com/yuxhhh</a></p>
-</section>
-
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
